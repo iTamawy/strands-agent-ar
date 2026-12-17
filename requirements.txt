@@ -1,0 +1,3 @@
+strands-agents[gemini]
+# Optional web UI: pip install streamlit
+# Optional Tavily search: pip install mcp
